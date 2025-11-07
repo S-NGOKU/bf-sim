@@ -1,0 +1,6 @@
+{
+  "alice": {
+    "type": "bcrypt",
+    "hash": "$2b$10$dLtcK.gDw81eh52b9zhp2.Em4tWIBI6Ivf30rK3k5YMRS9N237yAq"
+  }
+}
